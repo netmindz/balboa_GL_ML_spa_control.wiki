@@ -1,3 +1,5 @@
+See: https://github.com/netmindz/balboa_GL_ML_spa_control/discussions/3
+
 ## Status Message (S)
 
 **example**: fa 14 33 35 30 43 00 10 69 00 00 00 80 02 ff ff 5f 00 00 00 00 00 c4 ... etc
