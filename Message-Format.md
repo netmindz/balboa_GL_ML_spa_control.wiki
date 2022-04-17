@@ -22,14 +22,10 @@ We see the following message (let's call S1)
 fa140800e90008008002ffff5d000000000095
 ```
 
-then the slighting longer (let's call S2) - length differs
+then the slighting longer (let's call S2)
 
 ```
 fa140800e90008008002ffff5d000000000095fb0603450e0000ff74
-```
-vs
-```
-fa140800e90008008002ffff5d000000000095fb0603450e0007f8
 ```
 
 then will repeat (S1 again)
@@ -49,14 +45,8 @@ ae0d000000000000000000000000002d
 
 This message also follows the same pattern of short (U1), longer form (U2), short again (U1)
 
-The longer form does vary in length, e.g 
-
 ```
-ae0d000000000000000000000000002dfb0603450e0006f918
-```
-vs
-```
-ae0d000000000000000000000000002dfb0603450e0007f8
+ae0d000000000000000000000000002dfb0603450e0000ff74
 ```
 
 # Message Stream
