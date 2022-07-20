@@ -1,5 +1,13 @@
 See: https://github.com/netmindz/balboa_GL_ML_spa_control/discussions/3
 
+## Port Usage ##
+
+The control unit will send out it's status three times - once for each port on the control board. 
+
+The top panel then replies with a FB message.
+
+How the panel establishes which port it's attached to is not know yet. The RS424 is just shared bus
+
 ## Status Message (S)
 
 **example**: fa 14 33 35 30 43 00 10 69 00 00 00 80 02 ff ff 5f 00 00 00 00 00 c4 ... etc
@@ -15,41 +23,33 @@ See: https://github.com/netmindz/balboa_GL_ML_spa_control/discussions/3
 * light possibly? = 0/3/9 (off, on,  unknown - both pump1 and pump2 on)
 * status = 00/04 (idle, blower/pump3 on)
 
-### Repeating
+### FB Reply
 
-We see the following message (let's call S1)
-```
-fa140800e90008008002ffff5d000000000095
-```
-
-then the slighting longer (let's call S2)
+When the FA message is sent for the port of the top panel, it will reply
 
 ```
-fa140800e90008008002ffff5d000000000095fb0603450e0000ff74
-```
-
-then will repeat (S1 again)
-
-```
-fa140800e90008008002ffff5d000000000095
+fb0603450e0000ff74
 ```
 
 
 ## Unknown Message (U)
 
+The control unit also sends this message 3 times - once for each port
+
 ```
 ae0d000000000000000000000000002d
 ```
 
-### Repeating
+### Reply
 
-This message also follows the same pattern of short (U1), longer form (U2), short again (U1)
 
 ```
-ae0d000000000000000000000000002dfb0603450e0000ff74
+fb0603450e0000ff74
 ```
 
 # Message Stream
 
 S1,S2,S1,U1,U2,U1 (and repeat)
+
+Which message is the longer/query with reply is based on which port your panel is attached to
 
