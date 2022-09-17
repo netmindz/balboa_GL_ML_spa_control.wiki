@@ -1,12 +1,15 @@
 See: https://github.com/netmindz/balboa_GL_ML_spa_control/discussions/3
 
+## Pin 5 ##
+Pin 5 goes low at the end of ever message, so you can read data into a buffer, then process the message and clear the buffer when the pin goes low
+
 ## Port Usage ##
 
 The control unit will send out it's status three times - once for each port on the control board. 
 
 The top panel then replies with a FB message.
 
-How the panel establishes which port it's attached to is not know yet. The RS424 is just shared bus
+How the panel establishes which port it's attached to is not know yet. The RS485 is just shared bus
 
 ## Status Message (S)
 
