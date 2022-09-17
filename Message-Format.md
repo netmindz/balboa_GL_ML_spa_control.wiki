@@ -1,7 +1,7 @@
 See: https://github.com/netmindz/balboa_GL_ML_spa_control/discussions/3
 
 ## Pin 5 ##
-Pin 5 goes low at the end of ever message, so you can read data into a buffer, then process the message and clear the buffer when the pin goes low
+Pin 5 goes low at the end of ever message, so you can read data into a buffer, then process the message and clear the buffer
 
 ## Port Usage ##
 
