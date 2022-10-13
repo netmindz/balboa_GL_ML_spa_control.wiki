@@ -32,12 +32,25 @@ When the FA message is sent for the port of the top panel, it will reply with an
 
 ```
 fb0603450e0000ff74
+or 
+fb060343060000ffce
 ```
 
 To toggle the light, it would send
 ```
 fb0603450e0009f6f6
 ```
+
+fb06034
+(50e|306)
+{command:4}{checksum:4}
+
+commands:
+* 0001 - Temp Up
+* 0002 - Temp Down
+* 0005 - Temp +/-
+* 0006 - Jets
+* 0007 - Aux
 
 ## Unknown Message (AE)
 
