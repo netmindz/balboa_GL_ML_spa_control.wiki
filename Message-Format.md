@@ -11,7 +11,7 @@ The top panel then replies with a FB message.
 
 How the panel establishes which port it's attached to is not know yet. The RS485 is just shared bus
 
-## Status Message (S)
+## Status Message (FA)
 
 **example**: fa 14 33 35 30 43 00 10 69 00 00 00 80 02 ff ff 5f 00 00 00 00 00 c4 ... etc
 
@@ -35,7 +35,7 @@ fb0603450e0000ff74
 ```
 
 
-## Unknown Message (U)
+## Unknown Message (AE)
 
 The control unit also sends this message 3 times - once for each port
 
@@ -52,7 +52,7 @@ fb0603450e0000ff74
 
 # Message Stream
 
-S1,S2,S1,U1,U2,U1 (and repeat)
+The control panel queries each panel in turn over the shared RS485 bus. If there is a panel attached to that port, you will see an FB reply on the port, so if the top panel is connected to Port1 you will see
 
-Which message is the longer/query with reply is based on which port your panel is attached to
+FAFB,FA,FA,AEFB,AE,AE
 
