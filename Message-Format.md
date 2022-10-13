@@ -52,7 +52,7 @@ fb0603450e0000ff74
 
 # Message Stream
 
-The control panel queries each panel in turn over the shared RS485 bus. If there is a panel attached to that port, you will see an FB reply on the port, so if the top panel is connected to Port1 you will see
+Assuming main panel on port1
 
 FAFB,FA,FA,AEFB,AE,AE
 
