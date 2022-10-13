@@ -28,12 +28,16 @@ How the panel establishes which port it's attached to is not know yet. The RS485
 
 ### FB Reply
 
-When the FA message is sent for the port of the top panel, it will reply
+When the FA message is sent for the port of the top panel, it will reply with an FB message. This may contain commands  
 
 ```
 fb0603450e0000ff74
 ```
 
+To toggle the light, it would send
+```
+fb0603450e0009f6f6
+```
 
 ## Unknown Message (AE)
 
