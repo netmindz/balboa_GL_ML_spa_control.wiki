@@ -21,3 +21,20 @@ Do NOT connect pins 2, 4 or 5 directly to the ESP!
 * Pin6 - 9v connect to PSU +
 * Pin8 - GND connect to PSU- / PSU GND
 
+# Software
+
+Install the "sensor" app from this repo. Note you will need to create wifi.h following the example content but with your own WiFi details
+
+## Testing
+
+Watch the serial console to check the ESP boots correctly, look for the ip address the device has selected to use.
+
+Then goto that address in the status page and see if any info about the spa status is shown, e.g temp, mode, status
+
+## Home assistant
+
+Enter your MQTT connection detail into the code and deploy to the esp.
+
+You can use an app like MQTT Dash to confirm the messages from the spa.
+
+Then go to Home Assistant, integration, MQTT then add device 
