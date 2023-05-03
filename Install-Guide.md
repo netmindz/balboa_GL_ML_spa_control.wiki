@@ -25,11 +25,14 @@ Do NOT connect pins 2, 4 or 5 directly to the ESP!
 
 Install the "sensor" app from this repo. Note you will need to create wifi.h following the example content but with your own WiFi details
 
-`// *************************************************************************
-#define SECRET_SSID "my-network";  /* Enter your SSID */
-#define SECRET_PSK "my-wifi-passwords";   /* Enter your WPA2 passphrase */
-// *************************************************************************
-`
+`// *************************************************************************`
+
+`#define SECRET_SSID "my-network";  /* Enter your SSID */`
+
+`#define SECRET_PSK "my-wifi-passwords";   /* Enter your WPA2 passphrase */`
+
+`// *************************************************************************`
+
 
 ## Testing
 
