@@ -23,7 +23,7 @@ Do NOT connect pins 2, 4 or 5 directly to the ESP!
 
 # Software
 
-Install the "sensor" app from this repo. Note you will need to create wifi.h following the example content but with your own WiFi details
+Install the "sensor" app from this repo. Note you will need to create wifi_secrets.h following the example content but with your own WiFi details
 
 `// *************************************************************************`
 
