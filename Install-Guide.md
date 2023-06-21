@@ -45,6 +45,8 @@ Then goto that address in the status page and see if any info about the spa stat
 
 Enter your MQTT connection detail into the code and deploy to the esp.
 
+Define correct BROKER_ADDR also BROKER_USERNAME and BROKER_PASSWORD if your MQTT server uses authentication 
+
 You can use an app like MQTT Dash to confirm the messages from the spa.
 
 Then go to Home Assistant, integration, MQTT then add device 
