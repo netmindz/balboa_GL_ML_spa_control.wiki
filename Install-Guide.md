@@ -23,6 +23,8 @@ Technically we should NOT connect pins 2, 4 or 5 directly to the ESP, but it *ap
 
 NOTE: do **NOT** use the RX/TX pins on the ESP to connect to the RS485 adapter
 
+![diagram](https://raw.githubusercontent.com/netmindz/balboa_GL_ML_spa_control/main/Screenshot-2023-06-29-220058.png)
+
 # Software
 
 Install the "sensor" app from this repo. Note you will need to create wifi_secrets.h following the example content but with your own WiFi details
