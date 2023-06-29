@@ -1,16 +1,15 @@
 # Parts List
 * ESP32 or ESP8266 (ESP32 preferred)
 * RS485 adapter - (https://www.amazon.co.uk/gp/product/B07DN115BZ)
-* 5v to 3.3V level shifter
 * 8 pin Micro ATX 3mm connector - (https://www.digikey.co.uk/en/products/detail/molex/2147562082/12180458)
 * 5V PSU (https://www.amazon.co.uk/Power-Module-DC-DC-Supply-Converter/dp/B071ZRXKJY)
 
 ## Parts Notes
 Best to use the new automatic RX/TX RS485 adapters rather than the older MAX485 RE/DE ones
 
-As the controller board has multiple top panel connectors, we use or own. Do not try and use Y splitter
+As the controller board has multiple top panel connectors, we use our own. Do not try and use Y splitter
 
-Do NOT connect pins 2, 4 or 5 directly to the ESP!
+Technically we should NOT connect pins 2, 4 or 5 directly to the ESP, but it *appears* to be 5v tolerant. Previous use of a bi-directional level shifter causes too much of a delay, so was only suitable for read-only access
 
 # Wiring
 ![160260243-c27b434c-71e8-42cb-9c65-6f359e59aed2](https://user-images.githubusercontent.com/442066/163555400-60b982ef-be21-4256-8447-578924b0d1cc.png)
@@ -21,6 +20,8 @@ Do NOT connect pins 2, 4 or 5 directly to the ESP!
 * Pin5 - 5v digital pin - Panel Select
 * Pin6 - 9v connect to PSU +
 * Pin8 - GND connect to PSU- / PSU GND
+
+NOTE: do **NOT** use the RX/TX pins on the ESP to connect to the RS485 adapter
 
 # Software
 
