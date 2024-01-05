@@ -1,15 +1,13 @@
 See: https://github.com/netmindz/balboa_GL_ML_spa_control/discussions/3
 
 ## Pin 5 ##
-Pin 5 goes low at the end of ever message, so you can read data into a buffer, then process the message and clear the buffer
+Pin 5 goes low one port on the controller at a time, when it's time for that specific topside control panel to communicate. You can read data into a buffer, then process the message and send your reply.
 
 ## Port Usage ##
 
 The control unit will send out it's status three times - once for each port on the control board. 
 
 The top panel then replies with a FB message.
-
-How the panel establishes which port it's attached to is not know yet. The RS485 is just shared bus
 
 ## Status Message (FA)
 
@@ -20,7 +18,7 @@ How the panel establishes which port it's attached to is not know yet. The RS485
 
 * prefix = fa 14
 * temp = 33 35 30 = 340 or "---" when temp unknown
-* tempUnit = 43 = C or "-" when temp unknown
+* tempUnit = 43 = C, 46 = F or "-" when temp unknown
 * pump = 0/2/8 (off, pump1on, pump2on)
 * heater = 0/1/2 (off, on, flashing)
 * light possibly? = 0/3/9 (off, on,  unknown - both pump1 and pump2 on)
